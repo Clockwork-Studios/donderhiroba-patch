@@ -1,8 +1,12 @@
 // ==UserScript==
 // @name         DonderHiroba Translation Patch
 // @namespace    http://tampermonkey.net/
-// @version      0.1
+// @version      0.1.1
 // @description  Translate DonderHiroba
+// @homepageURL  https://github.com/Clockwork-Studios/donderhiroba-patch
+// @supportURL   https://github.com/Clockwork-Studios/donderhiroba-patch/issues
+// @updateURL    https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/donderhiroba-patch.user.js
+// @downloadURL  https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/donderhiroba-patch.user.js
 // @match        https://donderhiroba.jp/*
 // @grant        GM_xmlhttpRequest
 // @connect      raw.githubusercontent.com
@@ -15,9 +19,9 @@
     let translations = {};
 
     const files = [
-        "https://raw.githubusercontent.com/SkippyTheLost/donderhiroba-patch/main/translations/ui.json5",
-        "https://raw.githubusercontent.com/SkippyTheLost/donderhiroba-patch/main/translations/songs.json5",
-        "https://raw.githubusercontent.com/SkippyTheLost/donderhiroba-patch/main/translations/rewards.json5"
+        "https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/translations/ui.json5",
+        "https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/translations/songs.json5",
+        "https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/translations/rewards.json5"
     ];
 
     function mergeTranslations(newData) {
