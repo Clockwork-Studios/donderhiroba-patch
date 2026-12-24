@@ -11,10 +11,19 @@
 // @grant        GM_xmlhttpRequest
 // @connect      raw.githubusercontent.com
 // @require      https://cdn.jsdelivr.net/npm/json5@2.2.1/dist/index.min.js
+// @require      https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/ui/image-buttons.js
 // ==/UserScript==
 
 (function () {
     'use strict';
+
+    // Independent of the dictionary fetch: image buttons are immediately available.
+    if (typeof donderImageButtons !== 'undefined') {
+        const imageObserver = donderImageButtons.start(document);
+        window.addEventListener('pagehide', event => {
+            if (!event.persisted) imageObserver.disconnect();
+        });
+    }
 
     const base = 'https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/translations/';
     const dictionaries = ['ui', 'songs', 'rewards', 'artists', 'catalogue'];

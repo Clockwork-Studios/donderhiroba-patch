@@ -6,7 +6,7 @@ const {JSDOM} = require('jsdom');
 
 const root = path.resolve(__dirname, '..');
 const data = name => JSON.parse(fs.readFileSync(path.join(root, 'translations', name + '.json5'), 'utf8'));
-const script = fs.readFileSync(path.join(root, 'donderhiroba-patch.user.js'), 'utf8');
+const script = fs.readFileSync(path.join(root, 'ui/image-buttons.js'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'donderhiroba-patch.user.js'), 'utf8');
 
 function row(id, title) {
     return '<li><div class="songNameArea"><span class="songName">' + title +
@@ -40,7 +40,7 @@ test('catalogue is indexed by unique song IDs and all names are nonempty', () =>
 });
 
 test('translates a song by ID, preserves markup and adds localised credits once', async () => {
-    const dom = mount('<ul>' + row('1511','シャニムニ花火') + row('1548','よ～い！スターと！トビダスクール') + '</ul><a id="nav" href="/"><img src="nav.png">マイページ</a><p id="profile">初音ミク</p>');
+    const dom = mount('<ul>' + row('1511','シャニムニ花火') + row('1548','よ～い！スターと！トビダスクール') + '</ul><a id="nav" href="/"><img src="image/sp/640/menu_01_640.png">マイページ</a><p id="profile">初音ミク</p>');
     try {
         await settle();
         const doc = dom.window.document;
@@ -50,6 +50,8 @@ test('translates a song by ID, preserves markup and adds localised credits once'
         assert.equal(cards[1].querySelector('.songName').textContent,'よ～い！スターと！トビダスクール');
         assert.equal(doc.querySelector('#nav').textContent,'My Page');
         assert.ok(doc.querySelector('#nav img'));
+        assert.equal(doc.querySelector('#nav img').getAttribute('alt'),'Top');
+        assert.equal(doc.querySelector('#nav img').getAttribute('src'),'image/sp/640/menu_01_640.png');
         assert.equal(doc.querySelector('#profile').textContent,'初音ミク');
         doc.querySelector('ul').insertAdjacentHTML('beforeend',row('605','東京テディベア'));
         await settle();

@@ -34,3 +34,10 @@ The catalogue snapshot is keyed by the 1,134 song numbers seen in the live Donde
 - `translations/artist-sources.json5` distinguishes direct publisher credits and community English-name records.
 
 Sources: [Taiko Wiki's song metadata](https://github.com/taikowiki/taiko-song-database/tree/4086235f6605002c2ca87d57f2dfc8eb86bb28b0) (the `titleEn` field, not the explicitly unofficial `aliasEn`), the Japanese Taiko wiki's [official English Namco-title index](https://wikiwiki.jp/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%83%8A%E3%83%A0%E3%82%B3%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB/%E8%8B%B1%E8%AA%9E), [Bandai Namco Rhythm Festival](https://dondafulfestival-20th.taiko-ch.net/en/music/songlist.php), [PopTapBeat](https://poptapbeat.taiko-ch.net/en/list/), [Touhou 2026](https://taiko.namco-ch.net/taiko/en/special/touhou2026/index.php), [Crypton's official tour credits](https://piapro.net/japantour2025/special-report_en.html), and [Wikidata](https://www.wikidata.org/) (English labels matched to exact Japanese music-related artist names, not assumed to be official for every artist). Where official English names are still unconfirmed, Japanese is kept rather than invented.
+
+
+### Image-based interface labels
+
+Version 0.2.0 also includes 30 same-dimension SVG replacements for Japanese text baked into common UI graphics. Category colours and active/inactive tab states remain distinct, and the original image URLs and link behavior remain untouched. See [UI image replacements](ui/README.md) for the current scope; untranslated artwork falls back to the original image.
+
+Run `npm ci && npm test` to validate the catalogue and UI rules locally.
