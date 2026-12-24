@@ -23,3 +23,14 @@ For releases, edit `donderhiroba-patch.user.js` and increase `@version` before p
 - `translations/rewards.json5` — rewards
 
 This is not an official localisation.
+
+### Song catalogue and artist credits
+
+The catalogue snapshot is keyed by the 1,134 song numbers seen in the live DonderHiroba score lists on 24 December 2026. It contains only song-title and artist metadata, not scores, player details, audio, lyrics or charts.
+
+- `translations/songs.json5` contains English titles. Unverified literal translations and the source's unofficial aliases/romanisation fields are intentionally excluded.
+- `translations/artists.json5` contains English artist spellings where a published credit or an unambiguous music-related English artist label was found.
+- `translations/catalogue.json5` supplies song-number-based titles and credited artist names; the script displays credits in the score/ranking song list, preserving original names when no English spelling is known.
+- `translations/artist-sources.json5` distinguishes direct publisher credits and community English-name records.
+
+Sources: [Taiko Wiki's song metadata](https://github.com/taikowiki/taiko-song-database/tree/4086235f6605002c2ca87d57f2dfc8eb86bb28b0) (the `titleEn` field, not the explicitly unofficial `aliasEn`), the Japanese Taiko wiki's [official English Namco-title index](https://wikiwiki.jp/taiko-fumen/%E5%8F%8E%E9%8C%B2%E6%9B%B2/%E3%83%8A%E3%83%A0%E3%82%B3%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB/%E8%8B%B1%E8%AA%9E), [Bandai Namco Rhythm Festival](https://dondafulfestival-20th.taiko-ch.net/en/music/songlist.php), [PopTapBeat](https://poptapbeat.taiko-ch.net/en/list/), [Touhou 2026](https://taiko.namco-ch.net/taiko/en/special/touhou2026/index.php), [Crypton's official tour credits](https://piapro.net/japantour2025/special-report_en.html), and [Wikidata](https://www.wikidata.org/) (English labels matched to exact Japanese music-related artist names, not assumed to be official for every artist). Where official English names are still unconfirmed, Japanese is kept rather than invented.
