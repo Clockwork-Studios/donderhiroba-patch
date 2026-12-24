@@ -1,0 +1,93 @@
+{
+    // Artists
+    "初音ミク": "Hatsune Miku", // Vocaloid
+    "GUMI": "GUMI", // Vocaloid / SynthV
+    "ＩＡ": "IA", // Vocaloid
+    "重音テト": "Kasane Teto", // SynthV / UTAU
+    "鏡音リン": "Kagamine Rin", // Vocaloid
+    "鏡音レン": "Kagamine Len", // Vocaloid
+
+    "可不(?:\\s*\\(KAFU\\))?|KAFU": "KAFU", // Synthetic voice
+
+    "Ado": "Ado", // Singer
+
+    "GLAY": "GLAY",
+    "MOSHIMO": "MOSHIMO",
+    "Suchmos": "Suchmos",
+    "バンドじゃないもん！MAXX NAKAYOSHI": "Band ja Nai Mon! MAXX NAKAYOSHI",
+    "刀剣男士 team三条": "Touken Danshi Team Sanjou",
+    "加州清光": "Kashuu Kiyomitsu",
+    "原口沙輔": "Haraguchi Sasuke",
+    "和楽器バンド": "Wagakki Band",
+    "柊マグネタイト": "Hiiragi Magnetite",
+    "桃井はるこ": "Haruko Momoi",
+    "小林幸子": "Sachiko Kobayashi",
+    "水溜りボンド": "Mizutamari Bond",
+    "TOSHIMITSU": "TOSHIMITSU",
+    "ぁぃぁぃ": "aiai",
+    "えっちゃん": "ECCHAN",
+    "夕闇に誘いし漆黒の天使達": "YUYAMINIIZANAISHISHIKKOKUNOANGEL",
+    "ラトゥラトゥ": "LatuLatu",
+    "タケヤキ翔": "Syou Takeyaki",
+    "マイキ": "MAIKI",
+    "UUUMコラボユニット": "UUUM Collab Unit",
+    "アバンティーズ": "AVNTIS",
+    "んだほ": "Ndaho",
+    "ぺけたん": "PEKETAN",
+    "Fischer’s(‐フィッシャーズ‐)?": "Fischer’s",
+    "きゃりーぱみゅぱみゅ": "Kyary Pamyu Pamyu",
+    "粗品": "Shosina",
+    "彩宮すう\\(CV:( )?竹達彩奈\\)": "Ayana Taketatsu",
+    "ゴールデンボンバー": "Golden Bomber",
+    "福山雅治": "Masaharu Fukuyama",
+    "hololive IDOL PROJECT": "hololive IDOL PROJECT",
+    "薔薇☆Dice": "薔薇☆Dice", // No official English name
+    "ヨルシカ": "Yorushika",
+    "ずっと真夜中でいいのに。": "Zutomayo",
+    "DREAMS COME TRUE": "DREAMS COME TRUE",
+    "魔王魂": "Maoudamashii",
+    "すとぷり": "Strawberry Prince",
+    "ナユタン星人": "NayutalieN",
+    "フレデリック": "Frederic",
+    "ツユ": "TUYU",
+    "P丸様。": "Pmarusama", // YouTuber
+    "みきとP": "mikitoP", // Vocaloid Producer
+    "新しい学校のリーダーズ": "Atarashii Gakko!", // Girl Group
+    "Official髭男dism": "Official Hige Dandism", // Pop band
+    "平原綾香": "Ayaka Hirahara", // Singer
+    "ポラポリポスポ": "PolaPoriPosuPo", // YouTuber
+    "ツミキ": "Tsumiki", // Japanese singer-songwriter & Vocaloid Producer?
+    "音楽的同位体": "Musical Isotope", // Music Circle
+    "いよわ": "Iyowa", // Japanese musician, Vocaloid producer, songwriter and illustrator
+    "Knight A - 騎士A -": "Knight A - 騎士A -", // Music Circle
+    "TK from 凛として時雨": "TK from Ling toshite Shigure", // Musician
+    "こっちのけんと": "Kocchi no Kento", // Japanese singer-songwriter and internet personality
+    "しぐれうい": "Ui Shigure", // Japanese illustrator, manga artist, light novel character designer and VTuber
+    "竹下☆ぱらだいす": "Takeshita Paradise", // Musical artist
+    "しなこ": "Shinako", // Youtuber and singer
+    "ジュリアナの祟り": "Juliana no Tatari", // Rock band
+    "サツキ": "32ki", // Vocaloid producer
+    "カラフルピーチ": "ColorfulPeach", // Artist and youtuber
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+}

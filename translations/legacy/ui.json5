@@ -1,0 +1,220 @@
+{
+    "(.*)\\s*は(.*)の登録商標です。": "$1 is a registered trademark of $2.",
+    // Messages
+    "もうゲームサーバーは寝ているドン！": "The game server is already asleep!",
+    "設定は朝までできないドン！": "You can't change settings until morning!",
+
+    // /score_list.php
+    "楽曲一覧": "Song List",
+    "個人成績": "Individual Scores",
+    "世界": "World",
+    "日本": "Japan",
+    "登録県別": "Prefecture",
+
+    // Login Page
+    "お知らせだドン！": "Announcements!",
+
+    "こちらの「(.*)」ボタンから": "You can enter Donda Hiroba by clicking the 「$1」 button here.",
+    "ドンだーひろばに入ることができます。": "",
+
+    "「ドンだーひろば」をご利用の際は、利用規約(必読)にご同意ください。": "Before using Donder Hiroba, please agree to the Terms of Use.",
+
+    "「ドンだーひろば」をご利用の際は、": "Before using Donder Hiroba, please agree to the",
+    // Terms of Use
+    "にご同意ください。": ".",
+
+    "バンダイナムコID無料ユーザー登録": "Bandai Namco ID Registration",
+    "ドンだーひろばで出来ることを紹介するよ！": "Let me introduce what you can do on Donderhiroba!",
+    // Privacy Policy
+    "ご質問・お問い合わせ": "FAQs",
+
+    // Card Select Page
+    "カード登録 ((#)枚登録中)": "Card Registration ($1 Registered Card)",
+    "ゲームデータを閲覧するカードの": "Register and switch cards to view game data.",
+    "登録・切り替えを行います。": "",
+    "カードを新規に登録する": "Register a New Card",
+    "アクセスコード入力": "Enter access code",
+    "入力例": "Example",
+    "Bandai Namco Passportってなに？": "What is Bandai Namco Passport?",
+    "アクセスコード：": "Acess Code:",
+
+    "カードは最大３枚まで登録できます。": "You can register up to three cards.",
+    "カードを登録するためにはオンラインの太鼓の達人でプレイする必要があります。": "To register a card, you must play Taiko no Tatsujin.",
+    "登録したカードは、Bandai Namco Passportサイトにも自動で登録され、カード紛失時に新カードにデータを切替えられるサービスなどが受けられるようになります。": "Registered cards will also be automatically registered on the Bandai Namco Passport site, allowing you to receive services such as switching data to a new card if your card is lost.",
+
+    // /mypage_kisekae.php
+    "^今のきせかえセット$": "Current Theme Set",
+    "^決定を押すと、きせかえができるよ。$": "Press OK to change the theme.",
+    "^きせかえタンス$": "Dress-up chest",
+    "^リセット$": "Reset",
+    "^決定$": "Save",
+
+    "^いろ$": "Colour",
+    "^かお$": "Face",
+    "^どう$": "Band",
+    "^てあし$": "Hands & Feet",
+
+    "^きぐるみ$": "Costume",
+    "^あたま$": "Hat",
+    "^からだ$": "Body",
+    "^メイク$": "Makeup",
+    "^ぷちキャラ$": "Companion",
+    "^まだ持っていないドン！$": "I don't have it yet!",
+    "^はずす$": "Remove",
+
+    // My Page /mypage_top.php
+    "ドンだーネーム変更": "Donda Name",
+    // - Submenu
+    "新しいドンだーネームを入力するドン！": "Enter your new Don name!",
+    "本名などの個人情報の入力は、おやめください": "Please refrain from using your real name.",
+    "これでOK！": "Accept!",
+    "キャンセル": "Cancel",
+
+    "称号編集": "Title",
+    "ごほうび一覧": "Rewards List",
+
+    "大好きな曲": "My favorite song",
+    "お気に入りの曲": "Favorite Songs",
+    "未設定": "Not set",
+    "設定する": "Set up",
+
+    "その他の情報": "Other Information",
+    "その他設定・編集": "Other settings/editing",
+    "ゲーム中やドンだーひろばの自分の設定を変更することができます。": "You can change your settings during the game and in Donder Hiroba.",
+    "ブロックリストの確認": "Checking the block list",
+    "ブロックリストに登録されている人の確認ができます。": "You can check who is on your block list.",
+
+    // /mypage_block_list.php
+    "ブロックリスト": "Blocklist",
+    "対象者が存在しません。": "The target person does not exist.",
+
+    // /mypage_other_setting.php
+    // "国・地域": "Country/Region",
+    "マイページなどに表示されるプロフィールの「(.*)」を設定できます。": "You can set the 「$1」 for your profile, which will be displayed on your My Page etc.",
+    "ここで設定した内容はプロフィールの表示にのみ使用し、ゲーム内やドンだーひろば内での動作には影響しません。": "The settings you make here are only used to display your profile and will not affect your behavior in the game or within Donder Hiroba.",
+    "ご自身の国・地域を他プレイヤーに知らせたい場合などにご利用ください。": "Please use this if you want to let other players know your Country/Region.",
+
+    "プロフィール公開設定": "Profile visibility settings",
+    "自分の情報の公開範囲を設定できます。": "You can set the scope of disclosure of your information.",
+    "くわしくは": "\nFor more information, click ",
+    "こちら": "here",
+
+    "成績表示のむずかしさ": "Difficulty in displaying grades",
+    "どのむずかしさの王冠・スコアランク・ベストスコアを表示するかえらべます。": "You can choose which difficulty crowns, score ranks, and best scores to display.",
+
+    "成績表示": "Grade display",
+    "ゲーム中およびドンだーひろばの「総合成績パネル」、およびゲーム中に曲をえらぶ時の曲ごとの王冠・スコアランク・ベストスコアを表示するかどうかえらべます.": "You can choose whether to display the crown, score rank, and best score for each song during the game and on Donder Hiroba's 'Overall Score Panel,' as well as the band when selecting a song during the game.",
+
+    "段位表示設定": "Dan display settings",
+
+    "デフォルト演奏オプション": "Default Playback Options",
+    "ここで設定した内容をゲーム中自動的に反映します。ゲーム中の「演奏オプション」で設定を変更することもできます。": "The settings you make here will be automatically reflected during the game. You can also change the settings in the 'Performance Options' during the game.",
+    "はやさ": "Speed",
+    "ドロン": "Delon",
+    "あべこべ": "Upside down",
+    "ランダム": "Random",
+    "演奏スキップ": "Skip playback",
+    "演奏を途中でやめる機能を有効にするかえらべます。": "You can choose whether to enable the function to stop playback midway.",
+    "音符位置調整": "Adjust note position",
+    "ボイス": "Voice",
+    "演奏中のどんちゃんのVoiceのあり・なしをえらべます。": "You can choose whether or not to use Don-chan's voice while playing.", // TODO: Double translation
+
+    "双打譜面表示設定": "Double-hit score display settings",
+    "「双打譜面」の楽曲をあそべるようにするかどうかえらべます。": "You can choose whether to play the 'Double Hit Music' or the 'Band'.",
+    "「表示する」にすると、ゲーム中の各フォルダに対応する楽曲が出現し、ドンだーひろばでは成績のなどができます。": " If you select 'Show', the Music corresponding to each folder in the game will appear, and you can check your results in Donder Hiroba.",
+    "「双打譜面」の楽曲を含む大会・挑戦状に参加中は設定の変更ができません。": "You cannot change the settings while participating in a Tournament or Challenge that includes 'Dual Strike' music.",
+    "「双打譜面」の楽曲の成績は、総合成績パネルやランキングに反映されません。": "Music scores for 'double-hit charts' will not be reflected in the overall score panel or ranking.",
+
+    "「むずかしさからえらぶ」フォルダ設定": "'Select by difficulty' folder settings",
+    "むずかしさ": "Difficulty",
+    "の数": "Number of",
+    "表示順": "Display order",
+    "設定した内容にあてはまる曲がない場合は、何も設定されていない状態のフォルダになります。": "If there are no songs that match the settings you have made, the folder will be left empty.",
+
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+    "": "",
+
+    // /index.php
+    "国・地域": "Country/Region",
+    "太鼓番": "Taiko Drummer",
+
+    "どんメダルショップ": "Don Medal Shop",
+    "どんメダル": "Don Medal",
+    "夏": "Summer",
+
+    "自分の履歴": "History",
+    "スコアデータ": "Score Data",
+    "閲覧": "", // Second line
+
+    // - Headers
+    "カード登録": "Card Registration",
+    "枚登録中": " Registered Card",
+    "切り替え": "Switch Card",
+
+    // General UI
+    "ログイン": "Login",
+    "マイページ": "My Page",
+    "^きせかえ$": "Customize",
+    "スコアデータの確認": "View Scores",
+    "ランキング": "Ranking",
+
+    "フレンド一覧": "Friends List",
+
+    "ユーザー検索": "User Search",
+
+    "大会": "Tournament",
+    "挑戦状": "Challenge",
+
+    "^工事中$": "Coming Soon",
+    "^ご質問$": "Questions",
+    "^お問い合わせ$": "FAQs",
+
+    "利用規約(必読)": "Terms of Use",
+    "プライバシーポリシー / Privacy Policy": "Privacy Policy",
+    "プライバシーオプション": "Privacy Options",
+    "Bandai Namco Passport設定": "Bandai Namco Passport Settings",
+    "ユーザー切り替え": "Switch User",
+    "ユーザーSwitch Card": "Switch User", // Partial Translation
+    "ひろばを出る(ログアウト)": "Exit the plaza (log out)",
+
+    "$ドンだーひろば$": "Donder Hiroba",
+
+    "更新しますか？": "Do you want to update?",
+
+    // "設定": " Settings",
+
+    // Rewards List /reward_top.php
+    "^確認したいごほうびの種類を選ぶドン！$": "Choose the type of reward you want to check out!",
+    "^称号$": "Title",
+    "^楽曲$": "Music",
+    "^音色$": "Tone",
+    "^裏譜面$": "Secret Sheet Music",
+
+    // https://taiko.namco-ch.net/*
+    "各アイコンの説明はコチラ！": "Click here for an explanation of each icon!",
+    "収録楽曲は、国や地域によって異なる場合があります。": "The songs included may vary by country or region.",
+    "CAMPAIGNは現在終了しているものも含みます。": "CAMPAIGN may include those that have already ended.",
+    "曲名": "Song Name",
+    "難易度": "Difficulty",
+
+    // Misc
+    "「おに」": "「Extreme」",
+    "「おに[（(]裏[）)]」": "「Extreme (Hidden)」",
+    "【双打】": "【Double Hit】",
+    "太鼓の達人": "Taiko no Tatsujin",
+
+    // Punctuation
+    "[「『](.*)[』」]": "「$1」",
+    "[【〖](.*)[〗】]": "【$1】",
+    //"[。.．｡。。]$": ".",
+}

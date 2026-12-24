@@ -1,0 +1,258 @@
+{
+    "artists": [
+        [
+            "可不(?:\\s*\\(KAFU\\))?|KAFU",
+            "KAFU"
+        ],
+        [
+            "彩宮すう\\(CV:( )?竹達彩奈\\)",
+            "Ayana Taketatsu"
+        ]
+    ],
+    "first": [
+        [
+            "[「『](.*)[』」]",
+            "「$1」"
+        ],
+        [
+            "[【〖](.*)[〗】]",
+            "【$1】"
+        ]
+    ],
+    "media": [
+        [
+            "(.*) 懐玉・玉折",
+            "$1: Hidden Inventory / Premature Death"
+        ],
+        [
+            "映画(.*) バカうまっ！B級グルメサバイバル",
+            "$1: Very Tasty! B-class Gourmet Survival"
+        ],
+        [
+            "(.*) 神覚者候補選抜試験編",
+            "$1: Divine Awakening Candidate Selection Exam Arc"
+        ],
+        [
+            "VOCALOID(?:\\s*[(（]ボーカロイド[)）])?|ボーカロイド",
+            "VOCALOID"
+        ]
+    ],
+    "rewards": [
+        [
+            "きせかえ[（(](.*)[）)]「(.*)」",
+            "「$2」"
+        ],
+        [
+            "好きなむずかしさで 「(.*)」をプレイしよう",
+            "Play 「$1」 at your preferred difficulty level"
+        ],
+        [
+            "公式マイバチストラップ[（(](.*)[）)]",
+            "Official Baton Strap ($1)"
+        ],
+        [
+            "「(.*)」でゲットできるドン！",
+            "You can get it at the $1!"
+        ],
+        [
+            "好きなむずかしさで、「(.*)」「(.*)」「(.*)」の全曲と「(.*)」をクリアしよう",
+            "Complete all songs in the 「$1」, 「$2」,  and 「$3」, as well as 「$4」, at your preferred difficulty level."
+        ],
+        [
+            "きぐるみ「(.*)」ゲットだドーン♪",
+            "I got the 「$1」 costume! ♪"
+        ],
+        [
+            "好きなむずかしさで「(.*)」をプレイしよう",
+            "Play 「$1」 on your favorite difficulty!"
+        ],
+        [
+            "好きなむずかしさで、「(.*)」をクリアしよう",
+            "Complete 「$1」 on your favorite difficulty!"
+        ],
+        [
+            "「(.*)」の「(.*)」をフルコンボしよう",
+            "Complete a full combo of 「$1」 on 「$2」"
+        ],
+        [
+            "「(.*)」の「(.*)」で、連打数(\\d+)打以上でクリアしよう",
+            "Clear 「$1」 with $3 or more consecutive hits on 「$2」"
+        ],
+        [
+            "[ＡA][ＩI]バトル演奏モードで勝利数を増やしていくともらえるドン！",
+            "Get a bonus by increasing your win count in AI battle performance mode!"
+        ],
+        [
+            "^「(.+?)」の称号ゲットでもらえるドン！$",
+            "Earn the title “$1” to unlock this!"
+        ],
+        [
+            "^通算\\s*(\\d+)プレイ$",
+            "$1 Total Plays"
+        ],
+        [
+            "^ベストスコア\\s*(\\d+)回更新$",
+            "Improved Best Score $1 Times"
+        ]
+    ],
+    "songs": [
+        [
+            "映画「(.*)」主題歌",
+            "Theme song from the movie 「$1」"
+        ],
+        [
+            "ドラマ「(.*)」より",
+            "From the drama 「$1」"
+        ],
+        [
+            "映画「(.*)」より",
+            "From the movie 「$1」"
+        ],
+        [
+            "(TV)?アニメ「(.*)」(より)?",
+            "From the anime 「$2」"
+        ],
+        [
+            "「(.*)」より",
+            "From 「$1」"
+        ],
+        [
+            "「(.*)」オープニング主題歌",
+            "「$1」 Opening Theme"
+        ],
+        [
+            "「(.*)」オープニングテーマ",
+            "「$1」 Opening Theme"
+        ],
+        [
+            "「(.*)」エンディング・テーマ",
+            "「$1」 Ending Theme"
+        ],
+        [
+            "「(.*)」第1クールオープニングテーマ",
+            "「$1」 1st Opening Theme"
+        ],
+        [
+            "「(.*)」新テーマソング",
+            "「$1」 New Theme Song"
+        ],
+        [
+            "(.+)ワールド",
+            "$1 World"
+        ],
+        [
+            "強風オールバック\\(feat\\.歌愛ユキ\\)",
+            "Kyoufuu All Back (ft. Kaai Yuki)"
+        ],
+        [
+            "ベノム\\(feat.flower\\)",
+            "Venom (ft. Flower)"
+        ],
+        [
+            "\\+♂\\(プラス男子\\)",
+            "+ ♂ (Plus Danshi)"
+        ],
+        [
+            "4[+]1のそれぞれの未来",
+            "4+1 Myriad Futures"
+        ],
+        [
+            "M\\.S\\.S\\.Planet",
+            "M.S.S.Planet"
+        ],
+        [
+            "SstTAarR\\*",
+            "SstTAarR*"
+        ]
+    ],
+    "ui": [
+        [
+            "(.*)\\s*は(.*)の登録商標です。",
+            "$1 is a registered trademark of $2."
+        ],
+        [
+            "こちらの「(.*)」ボタンから",
+            "You can enter Donda Hiroba by clicking the 「$1」 button here."
+        ],
+        [
+            "カード登録\\s*\\((\\d+)枚登録中\\)",
+            "Card Registration ($1 registered)"
+        ],
+        [
+            "マイページなどに表示されるプロフィールの「(.*)」を設定できます。",
+            "You can set the 「$1」 for your profile, which will be displayed on your My Page etc."
+        ],
+        [
+            "「おに[（(]裏[）)]」",
+            "「Extreme (Hidden)」"
+        ],
+        [
+            "[「『](.*)[』」]",
+            "「$1」"
+        ],
+        [
+            "[【〖](.*)[〗】]",
+            "【$1】"
+        ],
+        [
+            "^カード登録\\s*\\((\\d+)枚登録中\\)$",
+            "Card Registration ($1 registered)"
+        ],
+        [
+            "^あと(\\d+)件挑戦状を送れるドン！$",
+            "You can send $1 more challenges!"
+        ],
+        [
+            "^承諾されてから(\\d+)日間$",
+            "$1 day(s) after acceptance"
+        ],
+        [
+            "^大会終了まで(\\d+)日以上$",
+            "At least $1 day(s) remaining"
+        ],
+        [
+            "^(\\d+(?:\\.\\d+)?)倍(?:（デフォルト）|\\(デフォルト\\))?$",
+            "$1×"
+        ],
+        [
+            "^左([1-5１-５])$",
+            "Left $1"
+        ],
+        [
+            "^右([1-5１-５])$",
+            "Right $1"
+        ],
+        [
+            "^([0-9]+)点$",
+            "$1 points"
+        ],
+        [
+            "^([0-9]+)回$",
+            "$1 times"
+        ],
+        [
+            "^([0-9]+)位$",
+            "Rank $1"
+        ],
+        [
+            "^(\\d{4}/\\d{1,2}/\\d{1,2})頃$",
+            "Around $1"
+        ],
+        [
+            "^(.+?)が、称号「(.+?)」をゲットしたドン！$",
+            "$1 earned the title “$2”!"
+        ],
+        [
+            "^(.+?)が、あたらしい(.+?)「(.+?)」をゲットしたドン！$",
+            "$1 got a new $2: “$3”!"
+        ],
+        [
+            "^隠し曲「(.+)」$",
+            "Hidden song: “$1”"
+        ],
+        [
+            "^隠し裏譜面「(.+)」$",
+            "Hidden Ura chart: “$1”"
+        ]
+    ]
+}

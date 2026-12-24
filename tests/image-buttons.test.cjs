@@ -24,6 +24,10 @@ for (const [name, [width, height]] of Object.entries(dimensions)) {
     assert.ok(!/[\u3040-\u30ff\u4e00-\u9faf]/.test(svg));
 }
 assert.equal(Object.keys(dimensions).length, 30);
+const header = lookup(path('top_16'),baseURI);
+assert.equal(header.width,640);assert.equal(header.height,146);
+const png=require('node:fs').readFileSync(require('node:path').resolve(__dirname,'../ui/images/top_16_640.png'));
+assert.equal(png.readUInt32BE(16),640);assert.equal(png.readUInt32BE(20),146);
 assert.equal(lookup('https://example.com' + path('menu_01')), undefined);
 assert.equal(lookup(path('btn_g_02')), undefined);
 assert.equal(lookup(path('level_icon_1')), undefined);

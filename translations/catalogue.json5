@@ -57,7 +57,9 @@
         "title": "3piece-JazzParty！",
         "artists": [
             "ミハイル"
-        ]
+        ],
+        "englishTitle": "3piece-JazzParty!",
+        "titleSource": "legacy-cdn"
     },
     "12": {
         "title": "夜櫻ブレヰダアズ",
@@ -85,7 +87,9 @@
             "三浦あずさ",
             "双海亜美",
             "秋月律子"
-        ]
+        ],
+        "englishTitle": "Nanasai button",
+        "titleSource": "legacy-cdn"
     },
     "15": {
         "title": "竜と黒炎の姫君",
@@ -191,7 +195,9 @@
         "artists": [
             "渡辺拓也",
             "天ヶ瀬冬馬、天道輝、鷹城恭二"
-        ]
+        ],
+        "englishTitle": "GLORIOUS RO@D",
+        "titleSource": "legacy-cdn"
     },
     "36": {
         "title": "Let It Go～ありのままで～",
@@ -224,14 +230,18 @@
         "artists": [
             "麻枝准",
             "Lia"
-        ]
+        ],
+        "englishTitle": "My Soul, Your Beats!",
+        "titleSource": "legacy-cdn"
     },
     "41": {
         "title": "グレート！アニマルカイザー!!",
         "artists": [
             "山本由貴子",
             "串田アキラ"
-        ]
+        ],
+        "englishTitle": "Great! Animal Kaiser!!",
+        "titleSource": "legacy-cdn"
     },
     "42": {
         "title": "アンパンマンのマーチ",
@@ -298,7 +308,9 @@
         "title": "くらえ！ブットバースト!!",
         "artists": [
             "濱本理央"
-        ]
+        ],
+        "englishTitle": "Kill it! But burst!!",
+        "titleSource": "legacy-cdn"
     },
     "52": {
         "title": "バーニングフォースメドレー",
@@ -333,7 +345,9 @@
         "artists": [
             "サカモト教授",
             "GUMI"
-        ]
+        ],
+        "englishTitle": "BOKURA NO SEKAI NI DANSUWO",
+        "titleSource": "legacy-cdn"
     },
     "60": {
         "title": "夜桜謝肉祭",
@@ -694,20 +708,26 @@
         "artists": [
             "Dr.Haggy、中山上等兵、Hiro",
             "ZUNTATA-J.A.M、karu.、沢城千春、Mitsu、トリ音、kyo、竹本順一、矢野義人、増渕裕二"
-        ]
+        ],
+        "englishTitle": "OPA by train! OPA! OPA! ‐ GMT mashup ‐",
+        "titleSource": "legacy-cdn"
     },
     "113": {
         "title": "電車で電車でGO！GO！GO！GC！ ‐ GMT remix ‐",
         "artists": [
             "Dr.Haggy、中山上等兵",
             "沢城千春"
-        ]
+        ],
+        "englishTitle": "GO by train! GO! GO! GC! ‐ GMT remix ‐",
+        "titleSource": "legacy-cdn"
     },
     "114": {
         "title": "リッジでリッジでGO！GO！GO！ ‐ GMT mashup ‐",
         "artists": [
             "Dr.Haggy、中山上等兵、Sampling Masters MEGA"
-        ]
+        ],
+        "englishTitle": "GO on the ridge! GO! GO! ‐ GMT mashup ‐",
+        "titleSource": "legacy-cdn"
     },
     "117": {
         "title": "DIMENSIONS",
@@ -719,7 +739,9 @@
         "title": "さちさちにしてあげる♪",
         "artists": [
             "小林幸子"
-        ]
+        ],
+        "englishTitle": "I'll Miku-Miku You♪",
+        "titleSource": "legacy-cdn"
     },
     "120": {
         "title": "ドンカマ2000",
@@ -786,7 +808,9 @@
         "artists": [
             "LindaAI-CUE",
             "MC Linn"
-        ]
+        ],
+        "englishTitle": "OctBEN2000",
+        "titleSource": "legacy-cdn"
     },
     "132": {
         "title": "地平線のエオリア",
@@ -855,7 +879,9 @@
         "artists": [
             "ギガれをる",
             "鏡音レン"
-        ]
+        ],
+        "englishTitle": "+♂ (Plus Danshi)",
+        "titleSource": "readable-fallback"
     },
     "141": {
         "title": "Fly away",
@@ -869,7 +895,9 @@
         "artists": [
             "増田裕子",
             "ケロポンズ"
-        ]
+        ],
+        "englishTitle": "Ebicanics",
+        "titleSource": "legacy-cdn"
     },
     "148": {
         "title": "FUJIN Rumble",
@@ -898,7 +926,9 @@
         "title": "ファンタジーゾーン OPA-OPA！ ‐ GMT remix ‐",
         "artists": [
             "Hiro(SEGA)"
-        ]
+        ],
+        "englishTitle": "Fantasy Zone OPA-OPA! ‐ GMT remix ‐",
+        "titleSource": "legacy-cdn"
     },
     "152": {
         "title": "G意識過剰",
@@ -914,7 +944,9 @@
         "artists": [
             "岡部啓一",
             "緒方智絵里、城ヶ崎莉嘉、多田李衣菜"
-        ]
+        ],
+        "englishTitle": "Angel Dream (Cinderella Girls)",
+        "titleSource": "readable-fallback"
     },
     "154": {
         "title": "Garakuta Doll Play",
@@ -981,7 +1013,9 @@
         "artists": [
             "164",
             "GUMI"
-        ]
+        ],
+        "englishTitle": "Amanojaku",
+        "titleSource": "legacy-cdn"
     },
     "168": {
         "title": "珈琲の味と",
@@ -1023,7 +1057,9 @@
         "artists": [
             "山下穂尊",
             "いきものがかり"
-        ]
+        ],
+        "englishTitle": "Haruta",
+        "titleSource": "legacy-cdn"
     },
     "178": {
         "title": "春竜 ～Haryu～",
@@ -1112,7 +1148,9 @@
         "title": "Ignis Danse",
         "artists": [
             "増渕裕二"
-        ]
+        ],
+        "englishTitle": "Ignis Dance",
+        "titleSource": "legacy-cdn"
     },
     "196": {
         "title": "夢色コースター",
@@ -1128,7 +1166,9 @@
         "artists": [
             "田代智一",
             "765PRO ALLSTARS"
-        ]
+        ],
+        "englishTitle": "The world is all one!!",
+        "titleSource": "legacy-cdn"
     },
     "198": {
         "title": "READY!!",
@@ -1165,14 +1205,18 @@
         "artists": [
             "田中秀和",
             "765PRO ALLSTARS"
-        ]
+        ],
+        "englishTitle": "myselfREST@RT",
+        "titleSource": "legacy-cdn"
     },
     "204": {
         "title": "M＠STERPIECE",
         "artists": [
             "神前暁",
             "765PRO ALLSTARS"
-        ]
+        ],
+        "englishTitle": "M@STERPIECE",
+        "titleSource": "legacy-cdn"
     },
     "205": {
         "title": "ONLY MY NOTE",
@@ -1205,7 +1249,9 @@
         "artists": [
             "中田ヤスタカ",
             "きゃりーぱみゅぱみゅ"
-        ]
+        ],
+        "englishTitle": "Invader Invader",
+        "titleSource": "legacy-cdn"
     },
     "211": {
         "title": "大空と太鼓の踊り",
@@ -1287,7 +1333,9 @@
         "title": "メタナイトの逆襲メドレー",
         "artists": [
             "石川淳"
-        ]
+        ],
+        "englishTitle": "Meta Knight's Counterattack Medley",
+        "titleSource": "legacy-cdn"
     },
     "223": {
         "title": "ケチャドン2000",
@@ -1306,7 +1354,9 @@
             "高槻やよい",
             "IM@S ALLSTARS",
             "765PRO ALLSTARS"
-        ]
+        ],
+        "englishTitle": "Sparkling",
+        "titleSource": "legacy-cdn"
     },
     "230": {
         "title": "The Windmill Song",
@@ -1353,7 +1403,9 @@
         "artists": [
             "ササキトモコ",
             "765PRO ALLSTARS"
-        ]
+        ],
+        "englishTitle": "Kyun! Vampire girl",
+        "titleSource": "legacy-cdn"
     },
     "242": {
         "title": "君をのせて",
@@ -1395,7 +1447,9 @@
         "artists": [
             "森慎太郎",
             "μ's"
-        ]
+        ],
+        "englishTitle": "We are in the current situation",
+        "titleSource": "legacy-cdn"
     },
     "248": {
         "title": "LOVE戦!!",
@@ -1411,7 +1465,9 @@
         "artists": [
             "水野良樹",
             "いきものがかり"
-        ]
+        ],
+        "englishTitle": "Love songs don't stop",
+        "titleSource": "legacy-cdn"
     },
     "252": {
         "title": "きたさいたま200",
@@ -1465,7 +1521,9 @@
         "artists": [
             "大野木宣幸",
             "サカモト教授"
-        ]
+        ],
+        "englishTitle": "Pico Pico Mappy",
+        "titleSource": "legacy-cdn"
     },
     "264": {
         "title": "メカデス。",
@@ -1685,7 +1743,9 @@
         "title": "無慈悲な王",
         "artists": [
             "椎名豪"
-        ]
+        ],
+        "englishTitle": "Merciless King",
+        "titleSource": "legacy-cdn"
     },
     "300": {
         "title": "Mulberry",
@@ -2027,7 +2087,9 @@
             "Hiro",
             "Sampling Masters MEGA",
             "COSIO"
-        ]
+        ],
+        "englishTitle": "Opa! Opa! RACER ‐ GMT mashup ‐",
+        "titleSource": "legacy-cdn"
     },
     "359": {
         "title": "RIDGE RACER STEPS ‐ GMT remix ‐",
@@ -2467,7 +2529,9 @@
         "title": "NeGa/PoSi*ラブ/コール",
         "artists": [
             "凋叶棕"
-        ]
+        ],
+        "englishTitle": "NeGa/PoSi*Love/Call",
+        "titleSource": "legacy-cdn"
     },
     "423": {
         "title": "Endless Seeker",
@@ -2513,7 +2577,9 @@
         "title": "光る闇",
         "artists": [
             "椎名豪"
-        ]
+        ],
+        "englishTitle": "Shining darkness",
+        "titleSource": "legacy-cdn"
     },
     "430": {
         "title": "となりのトトロ",
@@ -2566,7 +2632,9 @@
             "norion5",
             "柳沢直幹",
             "ある☆まじろう"
-        ]
+        ],
+        "englishTitle": "Fight! T3 Defense Force ～GDI mix～",
+        "titleSource": "legacy-cdn"
     },
     "436": {
         "title": "うさぎのしっぽ",
@@ -2690,7 +2758,9 @@
         "artists": [
             "Tatsh",
             "Tomomi Natori"
-        ]
+        ],
+        "englishTitle": "When",
+        "titleSource": "legacy-cdn"
     },
     "452": {
         "title": "X-DAY2000",
@@ -2840,7 +2910,9 @@
             "佐々木宏人",
             "765PRO ALLSTARS",
             "アイドルマスターズ"
-        ]
+        ],
+        "englishTitle": "THE IDOLM@STER",
+        "titleSource": "legacy-cdn"
     },
     "479": {
         "title": "Thank You！",
@@ -2859,7 +2931,9 @@
             "神前暁",
             "765PRO ALLSTARS",
             "アイドルマスターズ"
-        ]
+        ],
+        "englishTitle": "Cast a spell!",
+        "titleSource": "legacy-cdn"
     },
     "481": {
         "title": "shiny smile",
@@ -2874,14 +2948,18 @@
         "artists": [
             "宮崎まゆ",
             "new generations"
-        ]
+        ],
+        "englishTitle": "GOIN'! ! !",
+        "titleSource": "legacy-cdn"
     },
     "483": {
         "title": "待ち受けプリンス",
         "artists": [
             "佐藤貴文",
             "765PRO ALLSTARS"
-        ]
+        ],
+        "englishTitle": "Waiting Prince",
+        "titleSource": "legacy-cdn"
     },
     "484": {
         "title": "マジで…！？",
@@ -2907,7 +2985,9 @@
             "小西貴雄",
             "ボイジャー",
             "大空大地"
-        ]
+        ],
+        "englishTitle": "Ultraman X",
+        "titleSource": "legacy-cdn"
     },
     "495": {
         "title": "郢曲／暁闇",
@@ -3005,13 +3085,17 @@
         "title": "チェインクロニクル 通常バトルメドレー",
         "artists": [
             "Kai"
-        ]
+        ],
+        "englishTitle": "Chain Chronicle Normal Battle Medley",
+        "titleSource": "legacy-cdn"
     },
     "507": {
         "title": "チェインクロニクル 最終決戦メドレー",
         "artists": [
             "Kai"
-        ]
+        ],
+        "englishTitle": "Chain Chronicle Final Battle Medley",
+        "titleSource": "legacy-cdn"
     },
     "510": {
         "title": "ブレイクライン",
@@ -3059,13 +3143,17 @@
         "artists": [
             "黒須克彦",
             "μ's"
-        ]
+        ],
+        "englishTitle": "That's our miracle",
+        "titleSource": "legacy-cdn"
     },
     "517": {
         "title": "夜明けまであと3秒",
         "artists": [
             "Taku Inoue"
-        ]
+        ],
+        "englishTitle": "Three seconds left until dawn",
+        "titleSource": "legacy-cdn"
     },
     "518": {
         "title": "!!!カオスタイム!!!",
@@ -3144,7 +3232,9 @@
             "川井憲次",
             "朝倉リク",
             "ボイジャー"
-        ]
+        ],
+        "englishTitle": "GEED proof",
+        "titleSource": "legacy-cdn"
     },
     "536": {
         "title": "ロストワンの号哭",
@@ -3178,7 +3268,9 @@
             "ELEMENTAS",
             "越田Rute隆人",
             "あき"
-        ]
+        ],
+        "englishTitle": "Scream out! ‐Master Edit. ‐",
+        "titleSource": "legacy-cdn"
     },
     "540": {
         "title": "明星ロケット",
@@ -3198,19 +3290,25 @@
             "天海春香",
             "如月千早",
             "星井美希"
-        ]
+        ],
+        "englishTitle": "I MUST GO!",
+        "titleSource": "legacy-cdn"
     },
     "546": {
         "title": "指先からはじまる物語",
         "artists": [
             "郁原ゆう"
-        ]
+        ],
+        "englishTitle": "A story that starts at your fingertips",
+        "titleSource": "legacy-cdn"
     },
     "547": {
         "title": "ワンダーモモーイ",
         "artists": [
             "弓達公雄、桃井はるこ"
-        ]
+        ],
+        "englishTitle": "Wonder Momoi",
+        "titleSource": "legacy-cdn"
     },
     "548": {
         "title": "恋幻想（Love Fantasy）",
@@ -3281,7 +3379,9 @@
         "artists": [
             "川谷絵音",
             "ゲスの極み乙女"
-        ]
+        ],
+        "englishTitle": "It's not me except me",
+        "titleSource": "legacy-cdn"
     },
     "558": {
         "title": "オール・イン・マイハート",
@@ -3549,7 +3649,9 @@
         "title": "おさかな毎日！さかなクン",
         "artists": [
             "鈴木Daichi秀行"
-        ]
+        ],
+        "englishTitle": "Fish every day! Fish-kun",
+        "titleSource": "legacy-cdn"
     },
     "609": {
         "title": "星のカービィメドレー",
@@ -3564,7 +3666,9 @@
         "title": "Over Clock～開放～",
         "artists": [
             "NAOKI feat.un∞limited"
-        ]
+        ],
+        "englishTitle": "Over Clock～ open～",
+        "titleSource": "legacy-cdn"
     },
     "611": {
         "title": "世界はいつでもミステリー",
@@ -3638,13 +3742,17 @@
         "artists": [
             "高見沢俊彦",
             "水木一郎 with ボイジャー"
-        ]
+        ],
+        "englishTitle": "Orb prayer",
+        "titleSource": "legacy-cdn"
     },
     "623": {
         "title": "バトル－電光石火－",
         "artists": [
             "伊藤賢治"
-        ]
+        ],
+        "englishTitle": "battle－ lightning －",
+        "titleSource": "legacy-cdn"
     },
     "624": {
         "title": "Good‐bye my earth",
@@ -3729,7 +3837,9 @@
         "title": "仙酌絶唱のファンタジア",
         "artists": [
             "博麗神社例大祭コラボユニット"
-        ]
+        ],
+        "englishTitle": "Fantasia of Senku Zessho",
+        "titleSource": "legacy-cdn"
     },
     "641": {
         "title": "VICTORIA",
@@ -3751,20 +3861,26 @@
         "artists": [
             "浩川卿中二・淵ヶ谷増二",
             "神崎蘭子"
-        ]
+        ],
+        "englishTitle": "flower bud dream mill rhapsody ～ soul no guide ～",
+        "titleSource": "legacy-cdn"
     },
     "646": {
         "title": "ミツボシ☆☆★",
         "artists": [
             "kyo",
             "本田未央"
-        ]
+        ],
+        "englishTitle": "Mitsuboshi ☆☆★",
+        "titleSource": "legacy-cdn"
     },
     "648": {
         "title": "チェインクロニクル 総力戦メドレー",
         "artists": [
             "Kai (甲斐考博)"
-        ]
+        ],
+        "englishTitle": "Chain Chronicle Total War Medley",
+        "titleSource": "legacy-cdn"
     },
     "649": {
         "title": "毒LOＣＡＮdy♡",
@@ -3890,7 +4006,9 @@
         "artists": [
             "内田哲也",
             "城ヶ崎美嘉"
-        ]
+        ],
+        "englishTitle": "TOKIMEKI Escalation",
+        "titleSource": "legacy-cdn"
     },
     "677": {
         "title": "そつおめしき2ばん",
@@ -3905,13 +4023,17 @@
         "artists": [
             "コバヤシユウヤ(IOSYS)",
             "miko"
-        ]
+        ],
+        "englishTitle": "Original! Genius Cirno-chan☆",
+        "titleSource": "legacy-cdn"
     },
     "681": {
         "title": "チルノのパーフェクトさんすう教室 ⑨周年バージョン",
         "artists": [
             "IOSYSと愉快な⑨周年フレンズ"
-        ]
+        ],
+        "englishTitle": "Cirno's Perfect Sansu Classroom ⑨Anniversary Version",
+        "titleSource": "legacy-cdn"
     },
     "684": {
         "title": "FooFooカセット",
@@ -4091,7 +4213,9 @@
         "artists": [
             "担当",
             "福山雅治"
-        ]
+        ],
+        "englishTitle": "zero ‐ZERO‐",
+        "titleSource": "legacy-cdn"
     },
     "726": {
         "title": "さよならエレジー",
@@ -4116,21 +4240,27 @@
         "artists": [
             "ナユタン星人",
             "初音ミク"
-        ]
+        ],
+        "englishTitle": "Solar System Disco",
+        "titleSource": "legacy-cdn"
     },
     "730": {
         "title": "ヒバナ",
         "artists": [
             "DECO*27",
             "初音ミク"
-        ]
+        ],
+        "englishTitle": "HIBANA",
+        "titleSource": "legacy-cdn"
     },
     "732": {
         "title": "虹",
         "artists": [
             "ンダホ",
             "ぺけたん&ンダホ from フィッシャーズ"
-        ]
+        ],
+        "englishTitle": "Rainbow",
+        "titleSource": "legacy-cdn"
     },
     "733": {
         "title": "JOIN US",
@@ -4144,14 +4274,18 @@
         "artists": [
             "黒沢ダイスケ",
             "むらたたむ＆レディビアード"
-        ]
+        ],
+        "englishTitle": "super D&D ～completely lead eye mime ～",
+        "titleSource": "legacy-cdn"
     },
     "735": {
         "title": "D絶対！SAMURAIインザレイン",
         "artists": [
             "黒沢ダイスケ",
             "むらたたむ＆レディビアード"
-        ]
+        ],
+        "englishTitle": "D Absolutely! SAMURAI In the Rain",
+        "titleSource": "legacy-cdn"
     },
     "736": {
         "title": "人のお金で焼肉を食したい！",
@@ -4346,7 +4480,9 @@
         "artists": [
             "岩淵紗貴・一瀬貴之",
             "MOSHIMO"
-        ]
+        ],
+        "englishTitle": "Live short and fall in love, maiden",
+        "titleSource": "legacy-cdn"
     },
     "774": {
         "title": "ハンロック",
@@ -4385,7 +4521,9 @@
         "title": "λ7708",
         "artists": [
             "Taiji"
-        ]
+        ],
+        "englishTitle": "L7708",
+        "titleSource": "legacy-cdn"
     },
     "779": {
         "title": "Clotho クロートー",
@@ -4469,7 +4607,9 @@
         "artists": [
             "164",
             "GUMI"
-        ]
+        ],
+        "englishTitle": "Reverberation",
+        "titleSource": "legacy-cdn"
     },
     "798": {
         "title": "あの日出会えたキセキ",
@@ -4518,7 +4658,9 @@
         "artists": [
             "40mP",
             "初音ミク"
-        ]
+        ],
+        "englishTitle": "High spec NEET",
+        "titleSource": "legacy-cdn"
     },
     "809": {
         "title": "アルカリレットウセイ",
@@ -4688,7 +4830,9 @@
         "title": "B.B.K.K.B.K.K.",
         "artists": [
             "nora2r"
-        ]
+        ],
+        "englishTitle": "BBKKBKK.",
+        "titleSource": "legacy-cdn"
     },
     "845": {
         "title": "Dreadnought",
@@ -4741,7 +4885,9 @@
         "artists": [
             "伊勢大貴",
             "小杉保夫"
-        ]
+        ],
+        "englishTitle": "Puputto Fumutto Kaiketsu Dance",
+        "titleSource": "readable-fallback"
     },
     "855": {
         "title": "タベテモタベテモ",
@@ -4846,21 +4992,27 @@
         "artists": [
             "Drop",
             "初音ミク"
-        ]
+        ],
+        "englishTitle": "Picking girl watch",
+        "titleSource": "legacy-cdn"
     },
     "875": {
         "title": "グラーヴェ",
         "artists": [
             "niki",
             "初音ミク"
-        ]
+        ],
+        "englishTitle": "Grave",
+        "titleSource": "legacy-cdn"
     },
     "877": {
         "title": "刀剣乱舞",
         "artists": [
             "篤志・渡辺光彦",
             "刀剣男士 team三条 with加州清光"
-        ]
+        ],
+        "englishTitle": "Touken Ranbu",
+        "titleSource": "legacy-cdn"
     },
     "878": {
         "title": "Caribbean Knight",
@@ -5022,7 +5174,9 @@
         "artists": [
             "PolyphonicBranch",
             "鏡音リン・鏡音レン"
-        ]
+        ],
+        "englishTitle": "Retromania Rhapsody",
+        "titleSource": "legacy-cdn"
     },
     "909": {
         "title": "キレキャリオン",
@@ -5037,21 +5191,27 @@
         "title": "猫サンキュー",
         "artists": [
             "夕闇に誘いし漆黒の天使達"
-        ]
+        ],
+        "englishTitle": "Cat thank you",
+        "titleSource": "legacy-cdn"
     },
     "911": {
         "title": "神様の言うとおりに",
         "artists": [
             "マイキ",
             "ラトゥラトゥ"
-        ]
+        ],
+        "englishTitle": "Just as God says",
+        "titleSource": "legacy-cdn"
     },
     "913": {
         "title": "ギンギラ銀河",
         "artists": [
             "ナユタン星人",
             "すとぷり"
-        ]
+        ],
+        "englishTitle": "Gingira Galaxy",
+        "titleSource": "legacy-cdn"
     },
     "914": {
         "title": "シンクロニカ・エアライン",
@@ -5105,13 +5265,17 @@
         "title": "8月の坂",
         "artists": [
             "んだほ&ぺけたん from Fischer's"
-        ]
+        ],
+        "englishTitle": "August slope",
+        "titleSource": "legacy-cdn"
     },
     "922": {
         "title": "アバみ",
         "artists": [
             "アバンティーズ"
-        ]
+        ],
+        "englishTitle": "Abami",
+        "titleSource": "legacy-cdn"
     },
     "924": {
         "title": "青と夏",
@@ -5253,7 +5417,9 @@
         "title": "ミュートすればいいじゃん。",
         "artists": [
             "ぁぃぁぃ"
-        ]
+        ],
+        "englishTitle": "Just mute it",
+        "titleSource": "legacy-cdn"
     },
     "947": {
         "title": "だれかの心臓になれたなら",
@@ -5285,7 +5451,9 @@
         "artists": [
             "TAKU INOUE",
             "東雲和音"
-        ]
+        ],
+        "englishTitle": "Mani Mani (Prod). TAKU INOUE",
+        "titleSource": "legacy-cdn"
     },
     "951": {
         "title": "アイドル狂戦士(feat.佐藤貴文)",
@@ -5352,27 +5520,35 @@
         "title": "イイコ進化論（feat. O-LuHA）",
         "artists": [
             "えっちゃん"
-        ]
+        ],
+        "englishTitle": "Iiko evolution theory (feat). O-LuHA",
+        "titleSource": "legacy-cdn"
     },
     "964": {
         "title": "轟!!!",
         "artists": [
             "水溜りボンド"
-        ]
+        ],
+        "englishTitle": "Todoroki! ! !",
+        "titleSource": "legacy-cdn"
     },
     "967": {
         "title": "Hand Over (Prod. TEMPLIME)",
         "artists": [
             "KBSNK(TEMPLIME)",
             "外神田文芸高校電音部"
-        ]
+        ],
+        "englishTitle": "Hand Over (Prod. TEMPLIME",
+        "titleSource": "legacy-cdn"
     },
     "968": {
         "title": "Hyper Bass (feat. Yunomi)",
         "artists": [
             "Yunomi",
             "神宮前参道學園電音部"
-        ]
+        ],
+        "englishTitle": "Hyper Bass (feat). Yunomi",
+        "titleSource": "legacy-cdn"
     },
     "969": {
         "title": "いただきバベル (Prod. ケンモチヒデフミ)",
@@ -5388,7 +5564,9 @@
         "artists": [
             "PSYQUI",
             "鳳凰火凛"
-        ]
+        ],
+        "englishTitle": "Shining Lights (feat). PSYQUI",
+        "titleSource": "legacy-cdn"
     },
     "971": {
         "title": "星河一天",
@@ -5425,7 +5603,9 @@
         "artists": [
             "なきゃむりゃ",
             "結月ゆかり"
-        ]
+        ],
+        "englishTitle": "Kibou no Tsuki",
+        "titleSource": "legacy-cdn"
     },
     "976": {
         "title": "ぺた・PETA！？パンプキン",
@@ -5564,7 +5744,9 @@
         "artists": [
             "nyankobrq",
             "nyankobrq & yaca"
-        ]
+        ],
+        "englishTitle": "Twinkle night (feat. somunia)",
+        "titleSource": "legacy-cdn"
     },
     "998": {
         "title": "Connected World",
@@ -5594,7 +5776,9 @@
         "artists": [
             "佐藤貴文",
             "THE IDOLM@STER FIVE STARS!!!!!"
-        ]
+        ],
+        "englishTitle": "Let's laugh at everything",
+        "titleSource": "legacy-cdn"
     },
     "1002": {
         "title": "うっせぇわ",
@@ -5689,7 +5873,9 @@
         "title": "駆け抜けてゆく",
         "artists": [
             "すえP"
-        ]
+        ],
+        "englishTitle": "Run through",
+        "titleSource": "legacy-cdn"
     },
     "1020": {
         "title": "乱数調整のリバースシンデレラ",
@@ -5720,13 +5906,17 @@
         "artists": [
             "Teddy Park",
             "BLACKPINK"
-        ]
+        ],
+        "englishTitle": "DDU-DU DDU-D",
+        "titleSource": "legacy-cdn"
     },
     "1024": {
         "title": "bad guy",
         "artists": [
             "Billie Eilish"
-        ]
+        ],
+        "englishTitle": "Bad guy",
+        "titleSource": "legacy-cdn"
     },
     "1026": {
         "title": "睡蓮花",
@@ -5911,7 +6101,9 @@
         "title": "punk bastards",
         "artists": [
             "Sobrem"
-        ]
+        ],
+        "englishTitle": "Punk Bastards",
+        "titleSource": "legacy-cdn"
     },
     "1052": {
         "title": "仮想現実のテレスコープ",
@@ -6187,7 +6379,9 @@
         "title": "せかいのおと - sekai note -",
         "artists": [
             "FILTER SYSTEM"
-        ]
+        ],
+        "englishTitle": "Sekai no Oto - sekai note -",
+        "titleSource": "legacy-cdn"
     },
     "1106": {
         "title": "Libera Ray",
@@ -6274,7 +6468,9 @@
         "artists": [
             "まふまふ",
             "サトシ&ゴウ(CV:松本梨香・山下大輝)"
-        ]
+        ],
+        "englishTitle": "1・2・3",
+        "titleSource": "readable-fallback"
     },
     "1118": {
         "title": "はねまり体操",
@@ -6666,21 +6862,27 @@
         "artists": [
             "Shogo、早川博隆、Tsubasa",
             "港白金女学院電音部"
-        ]
+        ],
+        "englishTitle": "IAM (feat). Shogo, Tsubasa",
+        "titleSource": "legacy-cdn"
     },
     "1176": {
         "title": "Crush (Prod. SHOW)",
         "artists": [
             "SHOW",
             "真新宿GR学園電音部"
-        ]
+        ],
+        "englishTitle": "Crush (Prod. SHOW",
+        "titleSource": "legacy-cdn"
     },
     "1177": {
         "title": "good night baby (feat. Moe Shop)",
         "artists": [
             "Moe Shop & SEIJ",
             "犬吠埼紫杏"
-        ]
+        ],
+        "englishTitle": "good night baby (feat). Moe Shop",
+        "titleSource": "legacy-cdn"
     },
     "1178": {
         "title": "わたしの一番かわいいところ",
@@ -6815,7 +7017,9 @@
         "title": "Re ： End of a Dream",
         "artists": [
             "uma vs. モリモリあつし"
-        ]
+        ],
+        "englishTitle": "Re: End of a Dream",
+        "titleSource": "legacy-cdn"
     },
     "1198": {
         "title": "Brain Power",
@@ -6874,7 +7078,9 @@
     },
     "1207": {
         "title": "AtoZ,I leave toZ",
-        "artists": []
+        "artists": [],
+        "englishTitle": "AtoZ, I leave toZ",
+        "titleSource": "legacy-cdn"
     },
     "1208": {
         "title": "名古屋ばやし",
@@ -7805,7 +8011,9 @@
         "artists": [
             "D.watt",
             "しぐれうい"
-        ]
+        ],
+        "englishTitle": "Shukusei!! Loli God Requiem☆",
+        "titleSource": "legacy-cdn"
     },
     "1342": {
         "title": "Got Boost?",
@@ -8798,7 +9006,9 @@
         "artists": [
             "Sephid",
             "AnthV"
-        ]
+        ],
+        "englishTitle": "ln(guis・tics)",
+        "titleSource": "readable-fallback"
     },
     "1498": {
         "title": "Remnath",
@@ -8874,7 +9084,9 @@
         "artists": [
             "いれいす",
             "alto"
-        ]
+        ],
+        "englishTitle": "Koi no Yakusoku -2025 ver.-",
+        "titleSource": "readable-fallback"
     },
     "1513": {
         "title": "守護いスキっ！",
@@ -8882,14 +9094,18 @@
             "いれいす",
             "篠崎あやと",
             "橘亮祐"
-        ]
+        ],
+        "englishTitle": "Shugoi Suki!",
+        "titleSource": "readable-fallback"
     },
     "1514": {
         "title": "やれんのか夏！？アソビタイガー！",
         "artists": [
             "まろん",
             "マスタード"
-        ]
+        ],
+        "englishTitle": "Yaren no ka Natsu!? Asobi Tiger!",
+        "titleSource": "readable-fallback"
     },
     "1515": {
         "title": "カリスマックス",
@@ -8898,21 +9114,27 @@
             "MUTEKI DEAD SNAKE",
             "鈴木まなか",
             "Hiroki Sagawa"
-        ]
+        ],
+        "englishTitle": "CHARISMAX",
+        "titleSource": "publisher"
     },
     "1516": {
         "title": "ほんまやで☆なんでやねん☆しらんけど",
         "artists": [
             "モナキ",
             "岩崎貴文"
-        ]
+        ],
+        "englishTitle": "Honma ya de ☆ Nande yanen ☆ Shiran kedo",
+        "titleSource": "readable-fallback"
     },
     "1517": {
         "title": "サウダージ",
         "artists": [
             "ポルノグラフィティ",
             "ak.homma"
-        ]
+        ],
+        "englishTitle": "Saudade",
+        "titleSource": "readable-fallback"
     },
     "1518": {
         "title": "ワールドイズマイン CPK! Remix (かぐや&月見ヤチヨ ver.)",
@@ -8922,25 +9144,33 @@
             "月見ヤチヨ",
             "早見沙織",
             "ryo"
-        ]
+        ],
+        "englishTitle": "World is Mine CPK! Remix (Kaguya & Tsukimi Yachiyo ver.)",
+        "titleSource": "readable-fallback"
     },
     "1519": {
         "title": "はちゃめちゃわちゃライフ！",
         "artists": [
             "FRUITS ZIPPER",
             "玉屋2060%"
-        ]
+        ],
+        "englishTitle": "Hachamecha Wacha Life!",
+        "titleSource": "readable-fallback"
     },
     "1520": {
         "title": "釣りスピリッツ ワンダー メドレー",
-        "artists": []
+        "artists": [],
+        "englishTitle": "Ace Angler Wonder Medley",
+        "titleSource": "readable-fallback"
     },
     "1521": {
         "title": "湾岸ミッドナイト マキシマムチューン 6RR PLUS メドレー Vol.1",
         "artists": [
             "SAK.",
             "古代祐三"
-        ]
+        ],
+        "englishTitle": "Wangan Midnight Maximum Tune 6RR PLUS Medley Vol.1",
+        "titleSource": "readable-fallback"
     },
     "1522": {
         "title": "HYPERNOVA",
@@ -8969,27 +9199,35 @@
         "artists": [
             "私立恵比寿中学",
             "前山田健一"
-        ]
+        ],
+        "englishTitle": "Ebi Chili, Hajimemashita",
+        "titleSource": "readable-fallback"
     },
     "1526": {
         "title": "夜の踊り子",
         "artists": [
             "サカナクション",
             "山口一郎"
-        ]
+        ],
+        "englishTitle": "Yoru no Odoriko",
+        "titleSource": "readable-fallback"
     },
     "1527": {
         "title": "ルミナス-Luminous",
         "artists": [
             "アイナ・ジ・エンド",
             "Shin Sakiura"
-        ]
+        ],
+        "englishTitle": "Luminous",
+        "titleSource": "readable-fallback"
     },
     "1528": {
         "title": "湾岸ミッドナイト マキシマムチューン 6RR PLUS メドレー Vol.2",
         "artists": [
             "古代祐三"
-        ]
+        ],
+        "englishTitle": "Wangan Midnight Maximum Tune 6RR PLUS Medley Vol.2",
+        "titleSource": "readable-fallback"
     },
     "1534": {
         "title": "Time to dine",
@@ -9019,13 +9257,17 @@
         "title": "モンスターストライクメドレー ～メインテーマ・爆絶・勝利～",
         "artists": [
             "桑原理一郎"
-        ]
+        ],
+        "englishTitle": "Monster Strike Medley ~ Main Theme, Bakuzetsu, Victory ~",
+        "titleSource": "readable-fallback"
     },
     "1538": {
         "title": "モンスターストライクメドレー ～破界の星墓EX・絶対狂愛エゴイスト～",
         "artists": [
             "椎名ひかり"
-        ]
+        ],
+        "englishTitle": "Monster Strike Medley ~ Hakaisei no Haka EX, Zettai Kyouai Egoist ~",
+        "titleSource": "readable-fallback"
     },
     "1539": {
         "title": "どんどこどんどこどんどこどんどこどんタスティック!!!",
@@ -9042,14 +9284,18 @@
         "artists": [
             "かめりあ",
             "ななひら"
-        ]
+        ],
+        "englishTitle": "Bassline Yatteru? (lol)",
+        "titleSource": "readable-fallback"
     },
     "1541": {
         "title": "湾岸ミッドナイト マキシマムチューン 6RR PLUS メドレー Vol.3",
         "artists": [
             "古代祐三",
             "SAK"
-        ]
+        ],
+        "englishTitle": "Wangan Midnight Maximum Tune 6RR PLUS Medley Vol.3",
+        "titleSource": "readable-fallback"
     },
     "1542": {
         "title": "Glitch hoppin'",
@@ -9062,13 +9308,17 @@
         "title": "病名をつけてくれ",
         "artists": [
             "ゴールデンボンバー"
-        ]
+        ],
+        "englishTitle": "Byoumei wo Tsukete Kure",
+        "titleSource": "readable-fallback"
     },
     "1544": {
         "title": "残高ゼロ",
         "artists": [
             "ゴールデンボンバー"
-        ]
+        ],
+        "englishTitle": "Zandaka Zero",
+        "titleSource": "readable-fallback"
     },
     "1545": {
         "title": "君はドコ？",
@@ -9084,13 +9334,17 @@
             "しなこ",
             "竹下☆ぱらだいす",
             "MADAMADA"
-        ]
+        ],
+        "englishTitle": "Yooi! Star to! Tobidasu School",
+        "titleSource": "readable-fallback"
     },
     "1549": {
         "title": "キュートなキューたい",
         "artists": [
             "CUTIE STREET"
-        ]
+        ],
+        "englishTitle": "Cute na Qtai",
+        "titleSource": "readable-fallback"
     },
     "1550": {
         "title": "One Shot",

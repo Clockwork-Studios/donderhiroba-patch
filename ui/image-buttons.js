@@ -93,6 +93,12 @@ const donderImageButtons = (() => {
         '<rect x="2" y="2" width="254" height="79" rx="12" fill="url(#card)" stroke="#21a8dc" stroke-width="3"/>' +
         label('National Ranking', 112, 29, 25, '#9ee9f3', '#222', 5, 188));
 
+    // Preserve the artwork already authored for the original CDN patch.
+    assets.set('top_16_640.png', {
+        english: 'DonderHiroba (Translated)', width: 640, height: 146,
+        uri: 'https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/ui/images/top_16_640.png'
+    });
+
     const originalStyles = new WeakMap();
     function lookup(src, base = 'https://donderhiroba.jp/') {
         try {

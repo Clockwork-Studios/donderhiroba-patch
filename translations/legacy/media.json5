@@ -1,0 +1,43 @@
+{
+    "時をかける愛": "Someday or One Day", // Show
+    "名探偵コナン": "Detective Conan", // Show
+    " 11人目のストライカー": ": The Eleventh Striker", // Detective Conan Movie
+    " ゼロの執行人": ": Zero the Enforcer", // Detective Conan Movie
+    "もしドラ": "Moshidora", // Movie
+    "逃げるは恥だが役に立つ": "The Full-Time Wife Escapist", // Show
+    "まんぷく": "Manpuku", // Show
+    "呪術廻戦": "Jujutsu Kaisen", // Show
+    "(.*) 懐玉・玉折": "$1: Hidden Inventory / Premature Death", // Jujutsu Kaisen Movie
+    "君の名は。": "Your Name.", // Movie
+    "クレヨンしんちゃん": "Crayon Shin-chan", // Show
+    "映画(.*) バカうまっ！B級グルメサバイバル": "$1: Very Tasty! B-class Gourmet Survival", // Crayon Shin-chan Movie
+    "鬼滅の刃": "Demon Slayer", // Show
+    "ウタの歌 ONE PIECE FILM RED": "Uta's Song ONE PIECE FILM RED", // Movie Soundtrack
+    "機動戦士ガンダム 水星の魔女": "Mobile Suit Gundam: The Witch from Mercury", // Show
+    "うる星やつら": "Urusei Yatsura", // Show
+    "SPY×FAMILY": "SPY×FAMILY", // Show
+    "テイルズ オブ ザ レイズ": "Tales of the Rays", // Game
+    "チェンソーマン": "Chainsaw Man", // Show
+    "【推しの子】": "Oshi no Ko", // Show
+    "葬送のフリーレン": "Frieren: Beyond Journey's End", // Show
+    "ゾンビ・デ・ダンス": "Zombie Dance", // Show at Universal Studios Japan
+    "カルピスウォーター": "Calpis Water", // Commercial
+    "NTTドコモ": "NTT Docomo", "ドコモの学割": "Docomo's School Discount", // Commercial
+    "au 三太郎サッカー応援": "au Santaro Soccer Support", // Commercial
+
+    "ホリック xxxHOLiC": "xxxHolic", // Movie
+    "ワンピース": "One Piece", // Show
+    "僕のヒーローアカデミア": "My Hero Academia", // Show
+    "マッシュル-MASHLE-": "Mashle: Magic and Muscles", // Show
+    "(.*) 神覚者候補選抜試験編": "$1: Divine Awakening Candidate Selection Exam Arc", // Mashle Arc
+
+    "ダンダダン": "Dandadan", // Show
+    "忘却バッテリー": "Oblivion Battery", // Show
+    "極主夫道": "The Way of the Househusband", // Show
+    "くるり～誰が私と恋をした？～": "Kururi 〜Who’s in Love with me〜", // Drama show
+
+    "ユニバーサル･スタジオ･ジャパン": "Universal Studios Japan", // Location
+
+    "ヤマハ株式会社": "Yamaha Corporation", // Company
+    "VOCALOID(?:\\s*[(（]ボーカロイド[)）])?|ボーカロイド": "VOCALOID", // Software
+}

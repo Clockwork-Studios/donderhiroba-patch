@@ -1,13 +1,15 @@
 // ==UserScript==
 // @name         DonderHiroba Translation Patch
 // @namespace    http://tampermonkey.net/
-// @version      0.2.0
+// @version      0.5.0
 // @description  Translate DonderHiroba
 // @homepageURL  https://github.com/Clockwork-Studios/donderhiroba-patch
 // @supportURL   https://github.com/Clockwork-Studios/donderhiroba-patch/issues
+// @icon         https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/icons/donderhiroba.svg
 // @updateURL    https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/donderhiroba-patch.user.js
 // @downloadURL  https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/donderhiroba-patch.user.js
 // @match        https://donderhiroba.jp/*
+// @match        https://taiko.namco-ch.net/*
 // @grant        GM_xmlhttpRequest
 // @connect      raw.githubusercontent.com
 // @require      https://cdn.jsdelivr.net/npm/json5@2.2.1/dist/index.min.js
@@ -17,7 +19,11 @@
 (function () {
     'use strict';
 
-    // Independent of the dictionary fetch: image buttons are immediately available.
+    // Both the original CDN identity and the earlier GitHub identity may
+    // be installed. Only run one copy in a document.
+    if (document.documentElement.dataset.dhPatchActive) return;
+    document.documentElement.dataset.dhPatchActive = '0.5.0';
+
     if (typeof donderImageButtons !== 'undefined') {
         const imageObserver = donderImageButtons.start(document);
         window.addEventListener('pagehide', event => {
@@ -26,18 +32,15 @@
     }
 
     const base = 'https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/translations/';
-    const dictionaries = ['ui', 'songs', 'rewards', 'artists', 'catalogue'];
+    const dictionaries = ['ui', 'songs', 'rewards', 'artists', 'catalogue', 'media', 'legacy-patterns'];
+    const japanese = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/;
 
     function fetchJSON(name) {
         return new Promise((resolve, reject) => {
             GM_xmlhttpRequest({
-                method: 'GET',
-                url: base + name + '.json5',
+                method: 'GET', url: base + name + '.json5',
                 onload: response => {
-                    if (response.status < 200 || response.status >= 300) {
-                        reject(new Error(name + ': HTTP ' + response.status));
-                        return;
-                    }
+                    if (response.status < 200 || response.status >= 300) return reject(new Error(name + ': HTTP ' + response.status));
                     try { resolve(JSON5.parse(response.responseText)); }
                     catch (error) { reject(error); }
                 },
@@ -46,15 +49,21 @@
         });
     }
 
-    function escapeRegex(text) {
-        return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    }
-
+    function escapeRegex(text) { return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
     function clean(text) { return text.normalize('NFC').trim(); }
+    function normalized(text) { return clean(text).normalize('NFKC').replace(/\s+/g, ' '); }
 
     function makeMap(data) {
-        return new Map(Object.entries(data).filter(([key, value]) =>
-            key !== 'Placeholder' && typeof value === 'string').map(([key, value]) => [clean(key), value]));
+        const exact = new Map(), normalizedMap = new Map(), conflicts = new Set();
+        for (const [key, value] of Object.entries(data || {})) {
+            if (key === 'Placeholder' || typeof value !== 'string') continue;
+            exact.set(clean(key), value);
+            const n = normalized(key);
+            if (normalizedMap.has(n) && normalizedMap.get(n) !== value) conflicts.add(n);
+            else normalizedMap.set(n, value);
+        }
+        for (const n of conflicts) normalizedMap.delete(n);
+        return {get: key => exact.get(clean(key)) ?? normalizedMap.get(normalized(key)), exact};
     }
 
     function getSongNumber(value) {
@@ -62,113 +71,194 @@
         catch { return null; }
     }
 
-    function start({ui, songs, rewards, artists, catalogue}) {
-        const songNames = makeMap(songs);
-        const artistNames = makeMap(artists);
-        const rewardNames = makeMap(rewards);
-        const uiNames = makeMap(ui);
-        const keys = Array.from(uiNames.keys()).filter(key => key.length > 2).sort((a, b) => b.length - a.length);
+    function start(data) {
+        const {ui, songs, rewards, artists, catalogue, media} = data;
+        const songNames = makeMap(songs), artistNames = makeMap(artists), rewardNames = makeMap(rewards);
+        const uiNames = makeMap(ui), mediaNames = makeMap(media);
+        const keys = Array.from(uiNames.exact.keys()).filter(key => key.length > 2).sort((a,b) => b.length-a.length);
         const uiPattern = keys.length ? new RegExp(keys.map(escapeRegex).join('|'), 'g') : null;
+        const artistKeys = Array.from(artistNames.exact.keys()).filter(key => japanese.test(key)).sort((a,b)=>b.length-a.length);
+        const artistPattern = artistKeys.length ? new RegExp(artistKeys.map(escapeRegex).join('|'),'g') : null;
+        const rules = {};
+        for (const [section, entries] of Object.entries(data['legacy-patterns'] || {})) {
+            rules[section] = [];
+            for (const [pattern,replacement] of entries) {
+                try { rules[section].push([new RegExp(pattern,'g'),replacement]); }
+                catch (error) { console.warn('DonderHiroba invalid pattern:',section,pattern); }
+            }
+        }
         const pagePath = location.pathname;
+        const isOfficialSite = location.hostname === 'taiko.namco-ch.net';
+        const rewardPage = /\/(?:reward_|mypage_title|history_)/.test(pagePath);
         const songPage = /\/(?:score|rank)_detail\.php$/.test(pagePath);
         const pageSong = songPage ? getSongNumber(location.href) : null;
 
+        function translatedCapture(text) {
+            if (typeof text !== 'string') return '';
+            return songNames.get(text) ?? rewardNames.get(text) ?? artistNames.get(text) ?? mediaNames.get(text) ?? uiNames.get(text) ?? text;
+        }
+
+        function applyRules(text, sections) {
+            if (text.length > 3000) return text;
+            let result = text;
+            for (const section of sections) {
+                for (const [pattern,replacement] of rules[section] || []) {
+                    result = result.replace(pattern, (match,...args) => {
+                        if (!japanese.test(match)) return match;
+                        // Last two callback arguments are offset and source.
+                        const captures = args.slice(0,-2);
+                        return replacement.replace(/\$(\d+)/g, (_,index) =>
+                            translatedCapture(captures[Number(index)-1] || ''));
+                    });
+                }
+            }
+            return result;
+        }
+
+        function replaceQuoted(text) {
+            return text.replace(/[「『]([^」』]+)[」』]/g, (whole,name) => {
+                const value = translatedCapture(name);
+                return value === name ? whole : '“'+value+'”';
+            });
+        }
+
+        function translateUI(old, options = {}) {
+            const key = clean(old);
+            if (!key || !japanese.test(key)) return old;
+            const direct = (options.reward ? rewardNames.get(key) : undefined) ?? uiNames.get(key);
+            if (direct !== undefined) return old.replace(key,() => direct);
+            let result = applyRules(key,['first',...(options.reward?['rewards']:[]),'ui']);
+            if (options.reward) {
+                result = replaceQuoted(result);
+                const reward = rewardNames.get(result);
+                if (reward !== undefined) result = reward;
+            }
+            if (options.metadata) {
+                result = applyRules(result,['media','songs']);
+                result = replaceQuoted(result);
+                for (const [name, value] of mediaNames.exact) {
+                    if (japanese.test(name)) result = result.replaceAll(name,value);
+                }
+                if (artistPattern) result = result.replace(artistPattern,name=>artistNames.get(name));
+            }
+            if (uiPattern) result = result.replace(uiPattern,matched=>uiNames.get(matched) ?? matched);
+            // Numeric UI values used by settings selects: preserve native values.
+            result = result.replace(/^([０-９0-9．.]+)倍(?:(?:（|\()デフォルト(?:）|\)))?$/,(_,n)=>normalized(n)+'×'+(result.includes('デフォルト')?' (Default)':''));
+            return result === key ? old : old.replace(key,()=>result);
+        }
+
         function translateText(node) {
             const parent = node.parentElement;
-            if (!parent || parent.closest('script,style,textarea,input,select,[contenteditable],.songNameArea,.dh-patch-artists,[data-dh-song-title]')) return;
+            if (!parent || parent.closest('script,style,textarea,input,select,[contenteditable],.songNameArea,.songNameTitleScore,.dh-patch-artists,[data-dh-song-title],.userName,.donderName,.playerName')) return;
             const old = node.nodeValue;
-            const key = clean(old);
-            if (!key) return;
-            // Exact matching only for reward names; song titles/artist names are
-            // translated in dedicated catalogue elements, never in user names or
-            // arbitrary UI text.
-            const replacement = rewardNames.has(key) && parent.closest('[class*="reward"]')
-                ? old.replace(key, rewardNames.get(key))
-                : uiNames.has(key) ? old.replace(key, uiNames.get(key))
-                    : uiPattern ? old.replace(uiPattern, matched => uiNames.get(matched)) : old;
+            // The official song table stores song titles in direct TH text
+            // and media/source/artist metadata in a separate paragraph.
+            if (isOfficialSite && parent.matches('table th')) {
+                const en = songNames.get(clean(old)); if (en !== undefined) { node.nodeValue=old.replace(clean(old),()=>en); return; }
+            }
+            const replacement = translateUI(old,{reward:rewardPage, metadata:isOfficialSite && !!parent.closest('table th p')});
             if (replacement !== old) node.nodeValue = replacement;
         }
 
-        function translateSongTitle(element, songId) {
+        function translateSongTitle(element,songId) {
             const record = songId && catalogue[songId];
             const original = clean(element.textContent);
-            const englishTitle = record?.englishTitle || songNames.get(original);
-            element.setAttribute('data-dh-song-title', '');
+            const englishTitle = record?.englishTitle || songNames.get(original) || applyRules(original,['songs']);
+            element.setAttribute('data-dh-song-title','');
             if (englishTitle && original !== englishTitle) {
-                // Preserve nested link/icon markup, if the site adds it.
-                if (element.childElementCount === 0 || Array.from(element.children).every(child => child.tagName === 'BR')) {
+                // Original Japanese stays searchable and visible on hover.
+                if (record?.titleSource === 'legacy-cdn' || record?.titleSource === 'readable-fallback') {
+                    element.setAttribute('title',record.title+' (English reading / legacy translation; not verified official)');
+                }
+                if (element.childElementCount === 0 || Array.from(element.children).every(child=>child.tagName==='BR')) {
                     element.textContent = englishTitle;
                 } else {
-                    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+                    const walker = document.createTreeWalker(element,NodeFilter.SHOW_TEXT);
                     let node;
-                    while ((node = walker.nextNode())) {
-                        if (clean(node.nodeValue) === original) {
-                            node.nodeValue = englishTitle;
-                            break;
-                        }
+                    while ((node=walker.nextNode())) {
+                        if (clean(node.nodeValue)===original) {node.nodeValue=englishTitle;break;}
                     }
                 }
             }
             return record;
         }
 
-        function showArtistCredits(area, record) {
+        function showArtistCredits(area,record) {
             if (!record?.artists?.length) return;
-            const names = record.artists.map(name => artistNames.get(clean(name)) || name).filter(Boolean);
-            if (!names.length) return;
-            const label = names.join(' / ');
-            const existing = area.querySelector('.dh-patch-artists');
-            if (existing) {
-                if (existing.textContent !== label) existing.textContent = label;
-                return;
+            const label = record.artists.map(name=>artistNames.get(name) ?? (artistPattern?name.replace(artistPattern,n=>artistNames.get(n)):name)).filter(Boolean).join(' / ');
+            if (!label) return;
+            const existing=area.querySelector('.dh-patch-artists');
+            if (existing) {if(existing.textContent!==label)existing.textContent=label;return;}
+            const credits=document.createElement('small');
+            credits.className='dh-patch-artists';
+            credits.style.cssText='display:block;clear:both;font-size:0.78em;line-height:1.3;opacity:0.85;margin-top:2px;overflow-wrap:anywhere;';
+            credits.textContent=label;area.appendChild(credits);
+        }
+
+        function translateControls() {
+            for (const option of document.querySelectorAll('select option')) {
+                const old = option.textContent;
+                const value = translateUI(old);
+                if (value !== old) {
+                    if (!option.hasAttribute('value')) option.setAttribute('value',option.value);
+                    option.textContent=value;
+                }
             }
-            const credits = document.createElement('small');
-            credits.className = 'dh-patch-artists';
-            credits.style.cssText = 'display:block;clear:both;font-size:0.78em;line-height:1.3;opacity:0.85;margin-top:2px;overflow-wrap:anywhere;';
-            credits.textContent = label;
-            area.appendChild(credits);
+            for (const element of document.querySelectorAll('[title],[placeholder],[aria-label],img[alt]')) {
+                if (element.matches('[data-dh-song-title]')) continue;
+                for (const attr of ['title','placeholder','aria-label','alt']) {
+                    const old=element.getAttribute(attr);
+                    if (!old) continue;
+                    const value=translateUI(old);
+                    if (value!==old) element.setAttribute(attr,value);
+                }
+            }
+            for (const button of document.querySelectorAll('input[type=button]:not([name]),input[type=submit]:not([name])')) {
+                const value=translateUI(button.value);
+                if(value!==button.value)button.value=value;
+            }
         }
 
         function translatePage() {
-            document.querySelectorAll('.songNameArea .songName').forEach(element => {
-                const area = element.closest('.songNameArea');
-                const row = area.closest('li');
-                const link = row?.querySelector('a[href*="song_no="]');
-                const record = translateSongTitle(element, link ? getSongNumber(link.href) : null);
-                if (record && /\/(?:score|rank)_list\.php$/.test(pagePath)) showArtistCredits(area, record);
+            document.querySelectorAll('.songNameArea .songName').forEach(element=>{
+                const area=element.closest('.songNameArea'), row=area.closest('li');
+                const link=row?.querySelector('a[href*="song_no="]');
+                const record=translateSongTitle(element,link?getSongNumber(link.href):null);
+                if(record && /\/(?:score|rank)_list\.php$/.test(pagePath))showArtistCredits(area,record);
             });
-            if (pageSong) {
-                const heading = document.querySelector('h2');
-                if (heading && catalogue[pageSong]) translateSongTitle(heading, pageSong);
+            document.querySelectorAll('.songNameTitleScore h2').forEach(element=>translateSongTitle(element,null));
+            if(pageSong){
+                const heading=document.querySelector('h2');
+                if(heading&&catalogue[pageSong])translateSongTitle(heading,pageSong);
             }
-            document.querySelectorAll('.artistName,.songArtist,.song-artist,.artist-name').forEach(element => {
-                const key = clean(element.textContent);
-                if (artistNames.has(key) && element.childElementCount === 0) element.textContent = artistNames.get(key);
+            document.querySelectorAll('.artistName,.songArtist,.song-artist,.artist-name').forEach(element=>{
+                const key=clean(element.textContent),name=artistNames.get(key);
+                if(name&&name!==key&&element.childElementCount===0)element.textContent=name;
             });
-            const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-            let node;
-            while ((node = walker.nextNode())) translateText(node);
+            const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
+            let node;while((node=walker.nextNode()))translateText(node);
+            translateControls();
+            if(!isOfficialSite){
+                const pageHeading=document.querySelector('h1')?.textContent?.trim();
+                const title=pageHeading&&!japanese.test(pageHeading)&&pageHeading!=='DonderHiroba'?pageHeading+' | DonderHiroba':'DonderHiroba';
+                if(document.title!==title)document.title=title;
+            }
         }
 
         translatePage();
-        let pending = 0;
-        const observer = new MutationObserver(() => {
-            if (pending) return;
-            pending = requestAnimationFrame(() => {
-                pending = 0;
-                translatePage();
-            });
+        let pending=0;
+        const observer=new MutationObserver(()=>{
+            if(pending)return;
+            pending=requestAnimationFrame(()=>{pending=0;translatePage();});
         });
-        observer.observe(document.body, {childList:true, characterData:true, subtree:true});
-        window.addEventListener('pagehide', event => {
-            if (event.persisted) return; // BFCache restores the same page.
-            observer.disconnect();
-            if (pending) cancelAnimationFrame(pending);
-        }, {once:true});
+        observer.observe(document.body,{childList:true,characterData:true,subtree:true});
+        window.addEventListener('pagehide',event=>{
+            if(event.persisted)return;
+            observer.disconnect();if(pending)cancelAnimationFrame(pending);
+        },{once:true});
     }
-
-    Promise.all(dictionaries.map(async name => {
-        try { return [name, await fetchJSON(name)]; }
-        catch (error) { console.warn('DonderHiroba translation:', error); return [name, {}]; }
-    })).then(entries => start(Object.fromEntries(entries)));
+    Promise.all(dictionaries.map(async name=>{
+        try{return [name,await fetchJSON(name)];}
+        catch(error){console.warn('DonderHiroba translation:',error);return [name,{}];}
+    })).then(entries=>start(Object.fromEntries(entries)));
 })();

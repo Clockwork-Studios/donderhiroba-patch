@@ -1,0 +1,191 @@
+{
+    // /reward_kisekae.php
+    "きせかえ[（(](.*)[）)]「(.*)」": "「$2」",
+    "好きなむずかしさで 「(.*)」をプレイしよう": "Play 「$1」 at your preferred difficulty level",
+
+    // /reward_kisekae.php Costume
+    "段位道場": "Dan level dojo",
+    // "ゲットだドン": "",
+    "お祭りハッピ": "Happi Festival Coat",
+    "きせかえ！": "Dress-up!",
+    "AIどん": "AI Don",
+    "（青）": " (Blue)",
+    "（桃）": " (Peach)",
+    "（黄）": " (Yellow)",
+
+    // Muse Police
+    "ミューズポリスＣ": "Muse Police C",
+    "ミューズポリスＭ": "Muse Police M",
+
+    // Puzzle & Dragons
+    "パズドラ": "Puzzle & Dragons",
+    "ティラ": "Tira",
+    "たまドラ": "Tamadra",
+
+    // Yo-kai Watch
+    "ジバニャン": "Jibanyan",
+    "コマさん": "Komasan",
+
+    // Touhou Project Characters
+    "博麗霊夢": "Reimu Hakurei",
+    "霧雨魔理沙": "Marisa Kirisame",
+
+    // Misc Characters
+    "まうちゅー": "Mauchu",
+    "さかなクン": "Sakana-kun",
+    "星のカービィ": "Kirby",
+    "メタナイト": "Meta Knight",
+    "仮面ライダーガッチャード": "Kamen Rider Gotchard",
+
+    // /reward_kisekae.php?type=2 Hat
+    "きょうじゅ": "Professor",
+
+    // /reward_kisekae.php?type=3 Body
+    "こおりのドレス": "Ice Dress",
+    "世界一決定戦": "World Championship",
+    // "どん": "Don",
+    // "かつ": "Katsu",
+    "公式マイバチストラップ[（(](.*)[）)]": "Official Baton Strap ($1)",
+    "朱": "Red",
+    "蒼": "Blue",
+    "山吹": "Yellow",
+    "の購入特典シリアルコードをドンだーひろばで入力するとゲットできるドン！": "You can get it by entering the purchase bonus serial code at Donda Hiroba!",
+
+    // /reward_kisekae.php?type=5 Companion
+    // Vtubers
+    "不知火フレア": "Shiranui Flare",
+    "白銀ノエル": "Shirogane Noel",
+    "宝鐘マリン": "Houshou Marine",
+    "桃鈴ねね": "Momosuzu Nene",
+    "鷹嶺ルイ": "Takamine Rui",
+    "風真いろは": "Kazama Iroha",
+
+    // Meta Characters
+    "まきな": "Makina",
+    "（学生Ver.）": " (Student)",
+    "和田イヌ": "Wada Inu",
+    // Miku is translated in songs.json5
+
+    // /reward_ura.php
+    "隠し裏譜面": "Hidden secret sheet music",
+    "隠し裏譜面ゲットだドン！": "Get the hidden secret sheet music!",
+    "「(.*)」でゲットできるドン！": "You can get it at the $1!", // $1 = Don Medal Shop
+
+    // /reward_song.php
+    "隠し曲ゲットだドン！": "Got the hidden song!",
+    "隠し曲": "Hidden song ",
+
+    // /reward_title.php
+    "称号パーツ": "Title Parts",
+    "ごほうびがないドン": "Don has no reward",
+
+    "「ドンだーデビュー！」": "Don! Make your debut!",
+    "キミも今日からドンだーだドン！": "Starting today, you too can be a part of it!",
+
+    "「自慢のマイどんちゃん」": "My proud Donchan",
+    "キミのマイどんをみんなに自慢するドン": "Don boasts about his own Don to everyone",
+
+    "「通算 10プレイ」": "10 plays in total",
+    "たくさんあそんでくれてありがドン♪": "Thank you for playing with me so much! ♪",
+
+    "「ベストスコアの達人」": "Best Score Master",
+    "１回のゲームであそぶ曲の全てでベストスコアを更新してみよう": "Try to beat your best score for all songs played in one game",
+
+    "「演奏の達人」": "Master of Performance",
+    "クリア大成功！ワーイだドーン！！": "Great success! Yay!",
+
+    "「フルコンボの達人」": "Full Combo Master",
+    "１回のゲームであそぶ曲を全てフルコンボしてみよう": "Get a full combo on all songs played in one game",
+
+    "「765の達人」": "765 Master",
+    "": "",
+
+    "「876の達人」": "876 Master",
+    "": "",
+
+    "「ドンダフル大達人」": "Dondaful Master",
+    "": "",
+
+    "「ばいそくドンだー」": "It's Baisoku Don!",
+    "": "",
+
+    "「さんばいドンだー」": "Thank you, Don!",
+    "": "",
+
+    "「よんばいドンだー」": "Yonbai Donda!",
+    "": "",
+
+    "「あべこべドンだー」": "It's the other way around!",
+    "": "",
+
+    "「ドロンドンだー」": "It's Drondon!",
+    "": "",
+
+    "「きまぐれドンだー」": "It's a whimsical Don!",
+    "": "",
+
+    "「でたらめドンだー」": "That's bullshit Don!",
+    "": "",
+
+    "「恋の病治療中」": "Treatment for love sickness",
+    "": "",
+
+    "「漢の生き様」": "The Man's Way of Life",
+    "": "",
+
+    "「多次元干渉者」": "Multidimensional Interferer",
+    "": "",
+
+    "「愛ヲ詠イシ花」": "Flowers that sing of love",
+    "": "",
+
+    "「ドキがムネムネしちゃうの」": "My heart is beating so fast.",
+    "": "",
+
+    "「風を翔る騎士」": "Knight Flying Through the Wind",
+    "": "",
+
+    "「リミットブレイカー」": "Limit Breaker",
+    "": "",
+
+    "「歌姫」": "Diva",
+    "「たいこっぽいど」": "Taiko-poido",
+    "「クリスタルヴォイス」": "Crystal Voice",
+    "「プロデューサーさん」": "Producer-san",
+    "特定の曲をあそんでみるドン": "Try playing a specific song",
+
+    "「たいこのたしゅじん」": "The Master of the Drum",
+    "好きなむずかしさで、「(.*)」「(.*)」「(.*)」の全曲と「(.*)」をクリアしよう": "Complete all songs in the 「$1」, 「$2」,  and 「$3」, as well as 「$4」, at your preferred difficulty level.",
+
+    "「必殺旋風剣」": "Deadly Whirlwind Sword",
+
+    "「よき旅を」": "Have a nice trip",
+
+    "「シャレラの達人」": "Master of Charela",
+
+    "きぐるみ「(.*)」ゲットだドーン♪": "I got the 「$1」 costume! ♪",
+
+    "電脳進化": "Digital Evolution",
+    "称号ゲットだドーン♪": "Got the title! ♪",
+
+    "": "",
+    "": "",
+
+    "": "",
+    "": "",
+
+    "": "",
+    "": "",
+
+    "": "",
+    "": "",
+
+    "": "",
+    "": "",
+
+    "好きなむずかしさで「(.*)」をプレイしよう": "Play 「$1」 on your favorite difficulty!",
+    "好きなむずかしさで、「(.*)」をクリアしよう": "Complete 「$1」 on your favorite difficulty!",
+    "「(.*)」の「(.*)」をフルコンボしよう": "Complete a full combo of 「$1」 on 「$2」",
+    "「(.*)」の「(.*)」で、連打数(#*)打以上でクリアしよう": "Clear 「$1」 with $3 or more consecutive hits on 「$2」",
+    "[ＡA][ＩI]バトル演奏モードで勝利数を増やしていくともらえるドン！": "Get a bonus by increasing your win count in AI battle performance mode!",
+}

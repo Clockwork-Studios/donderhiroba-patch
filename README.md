@@ -41,3 +41,34 @@ Sources: [Taiko Wiki's song metadata](https://github.com/taikowiki/taiko-song-da
 Version 0.2.0 also includes 30 same-dimension SVG replacements for Japanese text baked into common UI graphics. Category colours and active/inactive tab states remain distinct, and the original image URLs and link behavior remain untouched. See [UI image replacements](ui/README.md) for the current scope; untranslated artwork falls back to the original image.
 
 Run `npm ci && npm test` to validate the catalogue and UI rules locally.
+
+
+### Legacy CDN reconciliation (0.5.0)
+
+The CDN's earlier release was **DonderHiroba Patch 0.4** with namespace
+`https://clockworkstudios.net/`, not the identity used in the early GitHub
+copy. Both install identities are supported:
+
+- [Original CDN identity (GitHub)](https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/donderhiroba.user.js)
+- [Earlier GitHub identity](https://raw.githubusercontent.com/Clockwork-Studios/donderhiroba-patch/main/donderhiroba-patch.user.js)
+
+Both have the same 0.5.0 code, icon, and GitHub update/download URLs. If both
+are installed, the page marker prevents a second copy from running.
+The original CDN location is a migration bridge; old data and artwork
+remain available to older installations. The six original JSON5 dictionaries
+are preserved under `translations/legacy/`; merged translations are under
+`translations/` (including the original media references, rewards and
+reviewed regular-expression rules). The user-authored 640 × 146 header artwork
+is preserved in `ui/images/top_16_640.png`. The official Taiko song-list
+website match has also been restored.
+
+This pass audits the homepage, scores and rankings, player profile, history,
+friends, player search, Dan-i Dojo, campaigns, challenge forms, tournament
+search, card selection, FAQ, wardrobe and title editor, favoured song
+selection, all five reward categories, and settings. It translates browser
+tab titles, option labels without changing their submitted values, accessible
+labels and dynamic counts. Individual obscure reward titles and long notices
+may still retain their original Japanese wording. Official English names
+are preferred; existing legacy translations and the few remaining readable
+fallbacks are marked as unverified on hover. A user's personal data is
+not included in the catalogue.
